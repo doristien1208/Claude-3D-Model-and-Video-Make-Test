@@ -1,5 +1,5 @@
 import type { FilmFrame, FilmPlayer } from '../cameras/film';
-import { END_CARD, SHOTS } from '../data/shots';
+import { CORNER_LABEL, END_CARD, SHOTS } from '../data/shots';
 
 const el = <K extends keyof HTMLElementTagNameMap>(tag: K, cls: string, text = ''): HTMLElementTagNameMap[K] => {
   const e = document.createElement(tag);
@@ -13,8 +13,9 @@ const clock = (t: number) => `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padSta
 /** 影片分鏡的畫面疊加（16:9 畫框內的空間名稱、淡入淡出黑畫面、片尾字卡）與底部控制列 */
 export function createFilmUI(player: FilmPlayer, onExit: () => void) {
   const frame = el('div', 'film-frame'), caption = el('div', 'film-caption'), black = el('div', 'film-black'), end = el('div', 'film-end');
+  const corner = el('div', 'film-corner', CORNER_LABEL);
   for (const line of END_CARD.lines) end.appendChild(el('p', '', line));
-  frame.append(black, caption, end);
+  frame.append(black, caption, corner, end);
 
   const bar = el('div', 'bar film-bar');
   const prev = el('button', '', '⏮'), play = el('button', '', '▶'), next = el('button', '', '⏭'), exit = el('button', '', '返回');
@@ -65,6 +66,8 @@ export function createFilmUI(player: FilmPlayer, onExit: () => void) {
       caption.textContent = f.shot?.caption ?? caption.textContent;
       caption.style.opacity = String(f.caption);
       black.style.opacity = String(f.black);
+      // 角落小字跟著畫面淡入淡出，片尾字卡時不顯示
+      corner.style.opacity = String(f.shot ? 0.85 * (1 - f.black) : 0);
       end.style.opacity = String(f.endCard);
       play.textContent = player.playing ? '❚❚' : '▶';
       if (document.activeElement !== range) range.value = String(player.t);
