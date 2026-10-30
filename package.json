@@ -9,7 +9,8 @@
     "typecheck": "tsc --noEmit",
     "preview": "vite preview",
     "verify:prep": "node tools/verify/instrument-ref.mjs",
-    "fetch:backplates": "node tools/fetch-backplates.mjs"
+    "fetch:backplates": "node tools/fetch-backplates.mjs",
+    "plan": "node tools/gen-plan.mjs"
   },
   "dependencies": {
     "lil-gui": "^0.21.0",

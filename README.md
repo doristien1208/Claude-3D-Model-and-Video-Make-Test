@@ -17,6 +17,7 @@ npm run dev
 - `http://localhost:5173/`：模型本體（俯瞰／漫遊、日夜、剖切、房間跳轉、小地圖；左側參數面板可開關各扇門）
 - `http://localhost:5173/?nomerge`：不合併靜態物件（除錯、逐件檢查時用；平常會把同區同材質的靜態物件合併，繪製呼叫從兩千多次降到約三百次）
 - `http://localhost:5173/?unrolled`：燈光迴圈改回 three.js 原本的展開寫法（比較用；每個著色器編譯約慢 5 倍）
+- `npm run plan`：依 `src/data/layout.ts` 重新產生平面配置圖 `docs/嵐與悠_住宅尺寸配置_v5.svg`（牆、門窗、窗簾盒、家具都直接讀模型資料，改了 layout 之後重跑即可）；後面加路徑可另外輸出到其他位置
 - `http://localhost:5173/compare.html`：參考版與新版並排對照（鏡頭同步，也可切換 A/B 疊圖）
 - `http://localhost:5173/tools/verify/harness.html`：自動比對幾何與像素。執行前先跑 `npm run verify:prep`，產生加了匯出功能的參考版副本
 
@@ -30,7 +31,7 @@ npm run dev
 | `src/lighting/` | 日／夜燈光預設 |
 | `src/cameras/` | 俯瞰（OrbitControls）、漫遊 |
 | `src/ui/` | 操作列、小地圖 |
-| `tools/` | 貼圖處理與平面圖產生器（Python）、比對工具 |
+| `tools/` | 貼圖處理（Python）、平面圖產生器（`gen-plan.mjs`）、比對工具 |
 | `handoff/` | 交接資料（參考版單檔、原始貼圖），唯讀，僅本機 |
 
 ## 素材授權
