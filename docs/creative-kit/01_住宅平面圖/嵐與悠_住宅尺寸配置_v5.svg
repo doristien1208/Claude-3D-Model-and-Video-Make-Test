@@ -1,0 +1,361 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="1605" viewBox="0 0 1240 1605">
+<rect x="0" y="0" width="1240" height="1605" fill="#fbfaf7"/>
+<g transform="translate(40,30)" id="layout-v5">
+<defs>
+<pattern id="woodgrain" width="42" height="42" patternUnits="userSpaceOnUse"><line x1="0" y1="15" x2="42" y2="15" stroke="#ddc7a8" stroke-width="1" opacity=".25"/><line x1="15" y1="0" x2="15" y2="42" stroke="#d4bda6" stroke-width=".6" opacity=".16"/></pattern>
+<pattern id="structural" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="14" height="14" fill="#53605f"/><line x1="0" y1="0" x2="0" y2="14" stroke="#788280" stroke-width="3" opacity=".47"/></pattern>
+<pattern id="tile" width="30" height="30" patternUnits="userSpaceOnUse"><rect width="30" height="30" fill="none" stroke="#cbd9d5" stroke-width="1"/></pattern>
+<pattern id="slat" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="#6b5442"/><line x1="0" y1="0" x2="0" y2="4" stroke="#3e3027" stroke-width="1.4"/></pattern>
+<marker id="arw" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#69877a" stroke-width="1.6"/></marker>
+</defs>
+<text x="70" y="48" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="30" font-weight="700" fill="#293236" text-anchor="start" >嵐・悠・羊駝｜住處平面配置</text>
+<text x="70" y="80" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="15" font-weight="400" fill="#777b77" text-anchor="start" >空間尺度 V5  ·  外廓 10.25 × 11.60 m  ·  約 36.0 坪  ·  由 3D 模型資料（layout.ts）產生</text>
+<rect x="70" y="125" width="1025" height="1155" rx="0" fill="#eee7dc" stroke="none" stroke-width="1" />
+<rect x="70" y="125" width="420" height="1155" rx="0" fill="#e6e6df" stroke="none" stroke-width="1" />
+<rect x="490" y="125" width="605" height="785" rx="0" fill="#f1e7da" stroke="none" stroke-width="1" />
+<rect x="70" y="125" width="1025" height="1155" rx="0" fill="url(#woodgrain)" stroke="none" stroke-width="1" />
+<rect x="70" y="125" width="420" height="1155" rx="0" fill="#e6e6df" stroke="none" stroke-width="1" opacity=".55"/>
+<rect x="76" y="131" width="410" height="165" rx="0" fill="#dfe8e6" stroke="none" stroke-width="1" />
+<rect x="76" y="131" width="410" height="165" rx="0" fill="url(#tile)" stroke="none" stroke-width="1" />
+<rect x="634" y="893" width="167" height="238" rx="0" fill="#dfe8e6" stroke="none" stroke-width="1" />
+<rect x="634" y="893" width="167" height="238" rx="0" fill="url(#tile)" stroke="none" stroke-width="1" />
+<rect x="839" y="122" width="251" height="134" rx="0" fill="#e2e9e0" stroke="none" stroke-width="1" />
+<rect x="809" y="1158" width="128" height="117" rx="0" fill="#fff2bd" stroke="none" stroke-width="1" />
+<rect x="937" y="1154" width="153" height="121" rx="0" fill="#fff2bd" stroke="none" stroke-width="1" />
+<rect x="77" y="212" width="180" height="83" rx="0" fill="#cfdedd" stroke="none" stroke-width="1" />
+<rect x="77" y="212" width="180" height="83" rx="0" fill="url(#tile)" stroke="none" stroke-width="1" />
+<rect x="635" y="1034" width="166" height="97" rx="0" fill="#cfe1e0" stroke="none" stroke-width="1" />
+<rect x="635" y="1034" width="166" height="97" rx="0" fill="url(#tile)" stroke="none" stroke-width="1" />
+<rect x="937" y="966" width="158" height="161.5" rx="0" fill="url(#structural)" stroke="#30373a" stroke-width="1" />
+<rect x="937" y="1127.5" width="43" height="26.5" rx="0" fill="url(#structural)" stroke="#30373a" stroke-width="1" />
+<text x="1016" y="1042.75" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="700" fill="#f5f6f2" text-anchor="middle" >實牆</text>
+<text x="1016" y="1066.75" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#e1e5e0" text-anchor="middle" >不可使用</text>
+<rect x="99.5" y="388" width="240" height="170" rx="6" fill="#dbd4ca" stroke="none" stroke-width="1" />
+<rect x="150" y="640" width="260" height="180" rx="6" fill="#dbd4ca" stroke="none" stroke-width="1" />
+<rect x="122.5" y="1060" width="230" height="160" rx="6" fill="#dbd4ca" stroke="none" stroke-width="1" />
+<rect x="617" y="568" width="360" height="270" rx="6" fill="#dbd4ca" stroke="none" stroke-width="1" />
+<rect x="624" y="576" width="346" height="254" rx="4" fill="#e9e3d8" stroke="none" stroke-width="1" />
+<line x1="64" y1="125" x2="95" y2="125" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="235" y1="125" x2="548" y2="125" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="712" y1="125" x2="841" y2="125" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="829" y1="118" x2="845" y2="118" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="1085" y1="118" x2="1101" y2="118" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="70" y1="119" x2="70" y2="390" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="70" y1="520" x2="70" y2="625" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="70" y1="825" x2="70" y2="1000" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="70" y1="1140" x2="70" y2="1286" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="64" y1="1280" x2="1101" y2="1280" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="1095" y1="112" x2="1095" y2="132" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="1095" y1="250" x2="1095" y2="305" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="1095" y1="470" x2="1095" y2="1185" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="1095" y1="1275" x2="1095" y2="1286" stroke="#30373a" stroke-width="12" stroke-linecap="butt"/>
+<line x1="835" y1="120" x2="835" y2="265" stroke="#30373a" stroke-width="10" stroke-linecap="butt"/>
+<line x1="831" y1="260" x2="850" y2="260" stroke="#30373a" stroke-width="8" stroke-linecap="butt"/>
+<line x1="1090" y1="260" x2="1099" y2="260" stroke="#30373a" stroke-width="8" stroke-linecap="butt"/>
+<line x1="490" y1="119.5" x2="490" y2="487" stroke="#30373a" stroke-width="11" stroke-linecap="butt"/>
+<line x1="490" y1="558" x2="490" y2="572" stroke="#30373a" stroke-width="11" stroke-linecap="butt"/>
+<line x1="490" y1="652" x2="490" y2="947" stroke="#30373a" stroke-width="11" stroke-linecap="butt"/>
+<line x1="490" y1="1027" x2="490" y2="1285.5" stroke="#30373a" stroke-width="11" stroke-linecap="butt"/>
+<line x1="65" y1="565" x2="495" y2="565" stroke="#30373a" stroke-width="10" stroke-linecap="butt"/>
+<line x1="65" y1="940" x2="495" y2="940" stroke="#30373a" stroke-width="10" stroke-linecap="butt"/>
+<line x1="65.5" y1="300" x2="400" y2="300" stroke="#30373a" stroke-width="9" stroke-linecap="butt"/>
+<line x1="480" y1="300" x2="494.5" y2="300" stroke="#30373a" stroke-width="9" stroke-linecap="butt"/>
+<line x1="625.5" y1="889" x2="809.5" y2="889" stroke="#30373a" stroke-width="9" stroke-linecap="butt"/>
+<line x1="630" y1="885" x2="630" y2="940" stroke="#30373a" stroke-width="8" stroke-linecap="butt"/>
+<line x1="630" y1="1015" x2="630" y2="1145" stroke="#30373a" stroke-width="8" stroke-linecap="butt"/>
+<line x1="630" y1="1220" x2="630" y2="1284" stroke="#30373a" stroke-width="8" stroke-linecap="butt"/>
+<line x1="805" y1="884.5" x2="805" y2="1284.5" stroke="#30373a" stroke-width="9" stroke-linecap="butt"/>
+<line x1="625.5" y1="1135" x2="809.5" y2="1135" stroke="#30373a" stroke-width="9" stroke-linecap="butt"/>
+<rect x="95" y="119" width="140" height="12" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="95" y1="125" x2="235" y2="125" stroke="#5f8d99" stroke-width="1" />
+<rect x="548" y="119" width="164" height="12" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="548" y1="125" x2="712" y2="125" stroke="#5f8d99" stroke-width="1" />
+<rect x="845" y="115" width="240" height="6" rx="0" fill="#c9d4d2" stroke="#6d7f7c" stroke-width="1" />
+<rect x="64" y="390" width="12" height="130" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="70" y1="390" x2="70" y2="520" stroke="#5f8d99" stroke-width="1" />
+<rect x="64" y="625" width="12" height="200" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="70" y1="625" x2="70" y2="825" stroke="#5f8d99" stroke-width="1" />
+<rect x="64" y="1000" width="12" height="140" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="70" y1="1000" x2="70" y2="1140" stroke="#5f8d99" stroke-width="1" />
+<rect x="1092" y="132" width="6" height="118" rx="0" fill="#c9d4d2" stroke="#6d7f7c" stroke-width="1" />
+<rect x="1089" y="305" width="12" height="165" rx="0" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<line x1="1095" y1="305" x2="1095" y2="470" stroke="#5f8d99" stroke-width="1" />
+<line x1="101" y1="307.5" x2="101" y2="560" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="307.5" x2="101" y2="307.5" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="560" x2="101" y2="560" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="101" y1="570" x2="101" y2="935" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="570" x2="101" y2="570" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="935" x2="101" y2="935" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="101" y1="945" x2="101" y2="1274" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="945" x2="101" y2="945" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="76" y1="1274" x2="101" y2="1274" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="1064" y1="264" x2="1064" y2="470" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="1089" y1="264" x2="1064" y2="264" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<line x1="1089" y1="470" x2="1064" y2="470" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="6 4"/>
+<polyline points="90.5,347 95.5,350 90.5,353 95.5,356 90.5,359 95.5,362 90.5,365 95.5,368 90.5,371 95.5,374 90.5,377 95.5,380 90.5,383 95.5,386 90.5,389 95.5,392 90.5,395 95.5,398 90.5,401 95.5,404 90.5,407 95.5,410 90.5,413 95.5,416 90.5,419 95.5,422 90.5,425 95.5,428 90.5,431 95.5,434 90.5,437 95.5,440 90.5,443 95.5,446 90.5,449 95.5,452 90.5,455 95.5,458 90.5,461 95.5,464 90.5,467 95.5,470 90.5,473 95.5,476 90.5,479 95.5,482 90.5,485 95.5,488 90.5,491 95.5,494 90.5,497 95.5,500 90.5,503 95.5,506 90.5,509 95.5,512 90.5,515 95.5,518 90.5,521 95.5,524 90.5,527 95.5,530 90.5,533 95.5,536 90.5,539 95.5,542 90.5,545 95.5,548 90.5,551 95.5,554 90.5,557" fill="none" stroke="#b39468" stroke-width="1.3"/>
+<polyline points="90.5,572 95.5,575 90.5,578 95.5,581 90.5,584 95.5,587 90.5,590 95.5,593 90.5,596 95.5,599 90.5,602 95.5,605 90.5,608 95.5,611 90.5,614 95.5,617 90.5,620 95.5,623 90.5,626 95.5,629 90.5,632 95.5,635 90.5,638 95.5,641 90.5,644 95.5,647 90.5,650 95.5,653 90.5,656 95.5,659 90.5,662 95.5,665 90.5,668 95.5,671 90.5,674 95.5,677 90.5,680 95.5,683 90.5,686 95.5,689 90.5,692 95.5,695 90.5,698 95.5,701 90.5,704 95.5,707 90.5,710 95.5,713 90.5,716 95.5,719 90.5,722 95.5,725 90.5,728 95.5,731 90.5,734 95.5,737 90.5,740 95.5,743 90.5,746 95.5,749 90.5,752 95.5,755 90.5,758 95.5,761 90.5,764 95.5,767 90.5,770 95.5,773 90.5,776 95.5,779 90.5,782 95.5,785 90.5,788 95.5,791 90.5,794 95.5,797 90.5,800 95.5,803 90.5,806 95.5,809 90.5,812 95.5,815 90.5,818 95.5,821 90.5,824 95.5,827 90.5,830 95.5,833 90.5,836 95.5,839 90.5,842 95.5,845 90.5,848 95.5,851 90.5,854 95.5,857 90.5,860 95.5,863 90.5,866 95.5,869 90.5,872 95.5,875 90.5,878 95.5,881 90.5,884 95.5,887 90.5,890 95.5,893 90.5,896 95.5,899 90.5,902 95.5,905 90.5,908 95.5,911 90.5,914 95.5,917 90.5,920 95.5,923 90.5,926 95.5,929 90.5,932" fill="none" stroke="#b39468" stroke-width="1.3"/>
+<polyline points="90.5,947 95.5,950 90.5,953 95.5,956 90.5,959 95.5,962 90.5,965 95.5,968 90.5,971 95.5,974 90.5,977 95.5,980 90.5,983 95.5,986 90.5,989 95.5,992 90.5,995 95.5,998 90.5,1001 95.5,1004 90.5,1007 95.5,1010 90.5,1013 95.5,1016 90.5,1019 95.5,1022 90.5,1025 95.5,1028 90.5,1031 95.5,1034 90.5,1037 95.5,1040 90.5,1043 95.5,1046 90.5,1049 95.5,1052 90.5,1055 95.5,1058 90.5,1061 95.5,1064 90.5,1067 95.5,1070 90.5,1073 95.5,1076 90.5,1079 95.5,1082 90.5,1085 95.5,1088 90.5,1091 95.5,1094 90.5,1097 95.5,1100 90.5,1103 95.5,1106 90.5,1109 95.5,1112 90.5,1115 95.5,1118 90.5,1121 95.5,1124 90.5,1127 95.5,1130 90.5,1133 95.5,1136 90.5,1139 95.5,1142 90.5,1145 95.5,1148 90.5,1151 95.5,1154 90.5,1157 95.5,1160 90.5,1163 95.5,1166 90.5,1169 95.5,1172 90.5,1175 95.5,1178 90.5,1181 95.5,1184 90.5,1187 95.5,1190 90.5,1193 95.5,1196 90.5,1199 95.5,1202 90.5,1205 95.5,1208 90.5,1211 95.5,1214 90.5,1217 95.5,1220 90.5,1223 95.5,1226 90.5,1229 95.5,1232 90.5,1235 95.5,1238 90.5,1241 95.5,1244 90.5,1247 95.5,1250 90.5,1253 95.5,1256 90.5,1259 95.5,1262 90.5,1265 95.5,1268 90.5,1271" fill="none" stroke="#b39468" stroke-width="1.3"/>
+<polyline points="1069.5,268 1074.5,271 1069.5,274 1074.5,277 1069.5,280 1074.5,283 1069.5,286 1074.5,289 1069.5,292 1074.5,295 1069.5,298 1074.5,301 1069.5,304 1074.5,307 1069.5,310 1074.5,313 1069.5,316 1074.5,319 1069.5,322 1074.5,325 1069.5,328 1074.5,331 1069.5,334 1074.5,337 1069.5,340 1074.5,343 1069.5,346 1074.5,349 1069.5,352 1074.5,355 1069.5,358 1074.5,361 1069.5,364 1074.5,367 1069.5,370 1074.5,373 1069.5,376 1074.5,379 1069.5,382 1074.5,385 1069.5,388 1074.5,391 1069.5,394 1074.5,397 1069.5,400 1074.5,403 1069.5,406 1074.5,409 1069.5,412 1074.5,415 1069.5,418 1074.5,421 1069.5,424 1074.5,427 1069.5,430 1074.5,433 1069.5,436 1074.5,439 1069.5,442 1074.5,445 1069.5,448 1074.5,451 1069.5,454 1074.5,457 1069.5,460 1074.5,463 1069.5,466" fill="none" stroke="#b39468" stroke-width="1.3"/>
+<line x1="490" y1="487" x2="419" y2="487" stroke="#30373a" stroke-width="3" />
+<path d="M419 487 A71 71 0 0 0 490 558" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<line x1="490" y1="572" x2="410" y2="572" stroke="#30373a" stroke-width="3" />
+<path d="M410 572 A80 80 0 0 0 490 652" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<line x1="490" y1="947" x2="410" y2="947" stroke="#30373a" stroke-width="3" />
+<path d="M410 947 A80 80 0 0 0 490 1027" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<line x1="480" y1="300" x2="480" y2="220" stroke="#30373a" stroke-width="3" />
+<path d="M480 220 A80 80 0 0 0 400 300" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<line x1="630" y1="940" x2="705" y2="940" stroke="#30373a" stroke-width="3" />
+<path d="M705 940 A75 75 0 0 1 630 1015" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<line x1="1095" y1="1275" x2="1005" y2="1275" stroke="#30373a" stroke-width="3" />
+<path d="M1005 1275 A90 90 0 0 1 1095 1185" fill="none" stroke="#727b77" stroke-width="1.5"/>
+<rect x="621" y="1143" width="4" height="79" rx="0" fill="#a88466" stroke="#76543c" stroke-width="1.2" />
+<rect x="621" y="1067" width="4" height="79" rx="0" fill="none" stroke="#a88466" stroke-width="1.2" stroke-dasharray="4 3"/>
+<line x1="615" y1="1171.1" x2="615" y2="1140.7" stroke="#76543c" stroke-width="1.4" marker-end="url(#arw)"/>
+<text x="599" y="1182.5" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12" font-weight="700" fill="#76543c" text-anchor="middle" transform="rotate(-90,599,1182.5)">拉門</text>
+<rect x="852" y="258" width="120" height="4" rx="0" fill="#cfe3e8" stroke="#5f8d99" stroke-width="1" />
+<rect x="970" y="263" width="120" height="4" rx="0" fill="#cfe3e8" stroke="#5f8d99" stroke-width="1" />
+<rect x="76" y="304.5" width="319" height="3" rx="0" fill="url(#slat)" stroke="none" stroke-width="1" />
+<rect x="1081" y="470" width="8" height="275" rx="0" fill="url(#slat)" stroke="none" stroke-width="1" />
+<rect x="150" y="945" width="176" height="2.5" rx="0" fill="#5b4636" stroke="none" stroke-width="1" />
+<rect x="127.5" y="308" width="184" height="5" rx="0" fill="#5b4636" stroke="none" stroke-width="1" />
+<rect x="129.5" y="313" width="180" height="200" rx="6" fill="#d5c1af" stroke="#796454" stroke-width="1.3" />
+<rect x="133.5" y="317" width="172" height="192" rx="5" fill="#f7f4ee" stroke="#b29f93" stroke-width="1" />
+<rect x="137.5" y="316" width="69" height="41" rx="9" fill="#fffefa" stroke="#d4cabf" stroke-width="1" />
+<rect x="140" y="319" width="64" height="34" rx="8" fill="none" stroke="#e2dbd1" stroke-width="0.8" />
+<rect x="232.5" y="316" width="69" height="41" rx="9" fill="#fffefa" stroke="#d4cabf" stroke-width="1" />
+<rect x="235" y="319" width="64" height="34" rx="8" fill="none" stroke="#e2dbd1" stroke-width="0.8" />
+<line x1="132.5" y1="358" x2="306.5" y2="358" stroke="#c9c3b5" stroke-width="1" />
+<rect x="129.5" y="441" width="180" height="54" rx="2" fill="#8d7a6b" stroke="none" stroke-width="1" opacity=".55"/>
+<rect x="157.5" y="947.5" width="160" height="200" rx="6" fill="#d5c1af" stroke="#796454" stroke-width="1.3" />
+<rect x="161.5" y="951.5" width="152" height="192" rx="5" fill="#f7f4ee" stroke="#b29f93" stroke-width="1" />
+<rect x="160.5" y="950.5" width="69" height="41" rx="9" fill="#fffefa" stroke="#d4cabf" stroke-width="1" />
+<rect x="163" y="953.5" width="64" height="34" rx="8" fill="none" stroke="#e2dbd1" stroke-width="0.8" />
+<rect x="245.5" y="950.5" width="69" height="41" rx="9" fill="#fffefa" stroke="#d4cabf" stroke-width="1" />
+<rect x="248" y="953.5" width="64" height="34" rx="8" fill="none" stroke="#e2dbd1" stroke-width="0.8" />
+<line x1="160.5" y1="992.5" x2="314.5" y2="992.5" stroke="#c9c3b5" stroke-width="1" />
+<rect x="157.5" y="1075.5" width="160" height="54" rx="2" fill="#8d7a6b" stroke="none" stroke-width="1" opacity=".55"/>
+<rect x="80" y="307.5" width="44" height="37" rx="3" fill="#a07a5c" stroke="#796454" stroke-width="1" />
+<rect x="315" y="307.5" width="44" height="37" rx="3" fill="#a07a5c" stroke="#796454" stroke-width="1" />
+<rect x="108" y="945" width="42" height="38" rx="3" fill="#a07a5c" stroke="#796454" stroke-width="1" />
+<rect x="326" y="945" width="42" height="38" rx="3" fill="#a07a5c" stroke="#796454" stroke-width="1" />
+<line x1="102" y1="307.5" x2="132" y2="347" stroke="#3a3f40" stroke-width="1.2" />
+<circle cx="132" cy="347" r="5.4" fill="#e9dfcc" stroke="#3a3f40" stroke-width="1" />
+<line x1="337" y1="307.5" x2="307" y2="347" stroke="#3a3f40" stroke-width="1.2" />
+<circle cx="307" cy="347" r="5.4" fill="#e9dfcc" stroke="#3a3f40" stroke-width="1" />
+<line x1="129" y1="945" x2="160" y2="985" stroke="#3a3f40" stroke-width="1.2" />
+<circle cx="160" cy="985" r="5.4" fill="#e9dfcc" stroke="#3a3f40" stroke-width="1" />
+<line x1="347" y1="945" x2="316" y2="985" stroke="#3a3f40" stroke-width="1.2" />
+<circle cx="316" cy="985" r="5.4" fill="#e9dfcc" stroke="#3a3f40" stroke-width="1" />
+<rect x="76" y="625" width="39" height="200" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1" />
+<line x1="79" y1="691.67" x2="112" y2="691.67" stroke="#c8ab89" stroke-width="1" />
+<line x1="79" y1="758.33" x2="112" y2="758.33" stroke="#c8ab89" stroke-width="1" />
+<rect x="178" y="900" width="250" height="35" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1" />
+<line x1="261.33" y1="903" x2="261.33" y2="932" stroke="#c8ab89" stroke-width="1" />
+<line x1="344.67" y1="903" x2="344.67" y2="932" stroke="#c8ab89" stroke-width="1" />
+<rect x="1053" y="752" width="36" height="214" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1" />
+<line x1="1056" y1="823.33" x2="1086" y2="823.33" stroke="#c8ab89" stroke-width="1" />
+<line x1="1056" y1="894.67" x2="1086" y2="894.67" stroke="#c8ab89" stroke-width="1" />
+<rect x="742" y="1149" width="46" height="117" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1" />
+<line x1="745" y1="1207.5" x2="785" y2="1207.5" stroke="#c8ab89" stroke-width="1" />
+<rect x="424.5" y="366" width="60" height="121" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1.2" />
+<line x1="426.5" y1="406.33" x2="482.5" y2="406.33" stroke="#c8ab89" stroke-width="1" />
+<line x1="426.5" y1="446.67" x2="482.5" y2="446.67" stroke="#c8ab89" stroke-width="1" />
+<line x1="426.5" y1="406.33" x2="482.5" y2="406.33" stroke="#c8ab89" stroke-width="1" />
+<line x1="426.5" y1="446.67" x2="482.5" y2="446.67" stroke="#c8ab89" stroke-width="1" />
+<rect x="425" y="1035" width="60" height="235" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1.2" />
+<line x1="427" y1="1082" x2="483" y2="1082" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1129" x2="483" y2="1129" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1176" x2="483" y2="1176" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1223" x2="483" y2="1223" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1082" x2="483" y2="1082" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1129" x2="483" y2="1129" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1176" x2="483" y2="1176" stroke="#c8ab89" stroke-width="1" />
+<line x1="427" y1="1223" x2="483" y2="1223" stroke="#c8ab89" stroke-width="1" />
+<rect x="796" y="131" width="34" height="134" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1.2" />
+<line x1="798" y1="229" x2="828" y2="229" stroke="#c8ab89" stroke-width="1" />
+<line x1="798" y1="229" x2="828" y2="229" stroke="#c8ab89" stroke-width="1" />
+<rect x="1037" y="520" width="44" height="190" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1.2" />
+<line x1="1039" y1="567.5" x2="1079" y2="567.5" stroke="#c8ab89" stroke-width="1" />
+<line x1="1039" y1="615" x2="1079" y2="615" stroke="#c8ab89" stroke-width="1" />
+<line x1="1039" y1="662.5" x2="1079" y2="662.5" stroke="#c8ab89" stroke-width="1" />
+<rect x="941" y="923" width="112" height="43" rx="2" fill="#9d7a5e" stroke="#796454" stroke-width="1.2" />
+<line x1="969" y1="925" x2="969" y2="964" stroke="#c8ab89" stroke-width="1" />
+<line x1="997" y1="925" x2="997" y2="964" stroke="#c8ab89" stroke-width="1" />
+<line x1="1025" y1="925" x2="1025" y2="964" stroke="#c8ab89" stroke-width="1" />
+<rect x="980" y="1127.5" width="109" height="26.5" rx="2" fill="#8c6a51" stroke="#796454" stroke-width="1.2" />
+<line x1="1016.33" y1="1129.5" x2="1016.33" y2="1152" stroke="#c8ab89" stroke-width="1" />
+<line x1="1052.67" y1="1129.5" x2="1052.67" y2="1152" stroke="#c8ab89" stroke-width="1" />
+<line x1="1016.33" y1="1129.5" x2="1016.33" y2="1152" stroke="#c8ab89" stroke-width="1" />
+<line x1="1052.67" y1="1129.5" x2="1052.67" y2="1152" stroke="#c8ab89" stroke-width="1" />
+<rect x="76" y="131" width="176" height="81" rx="0" fill="#c3cfcc" stroke="#8fa29e" stroke-width="1" />
+<rect x="80" y="135" width="170" height="75" rx="24" fill="#f7faf8" stroke="#78908c" stroke-width="1.3" />
+<rect x="90" y="144" width="150" height="57" rx="20" fill="#d4e5e7" stroke="#a1bec2" stroke-width="1" />
+<circle cx="98" cy="172.5" r="3.5" fill="#8d9a97" stroke="none" stroke-width="1" />
+<line x1="77" y1="256" x2="110" y2="256" stroke="#5b6461" stroke-width="1.5" />
+<rect x="97" y="243" width="26" height="26" rx="2" fill="none" stroke="#779996" stroke-width="1.4" />
+<line x1="755" y1="1130" x2="755" y2="1110" stroke="#5b6461" stroke-width="1.5" />
+<rect x="742" y="1097" width="26" height="26" rx="2" fill="none" stroke="#779996" stroke-width="1.4" />
+<rect x="78" y="216" width="4.3" height="75" rx="0" fill="#8d9a97" stroke="none" stroke-width="1" />
+<rect x="673" y="1124.5" width="90" height="4.3" rx="0" fill="#8d9a97" stroke="none" stroke-width="1" />
+<line x1="259.5" y1="131" x2="259.5" y2="225" stroke="#5f8d99" stroke-width="3" />
+<line x1="635" y1="1034.5" x2="745" y2="1034.5" stroke="#5f8d99" stroke-width="3" />
+<rect x="77" y="280" width="15" height="14" rx="0" fill="#5b6461" stroke="none" stroke-width="1" />
+<rect x="280" y="131" width="56" height="18" rx="2" fill="#a07a5c" stroke="#8a9896" stroke-width="1" />
+<rect x="289" y="149" width="38" height="54" rx="19" fill="#fafaf6" stroke="#8a9896" stroke-width="1.2" />
+<rect x="739" y="894.5" width="40" height="10" rx="2" fill="#c3cfcc" stroke="#8a9896" stroke-width="1" />
+<rect x="740" y="904.5" width="38" height="54" rx="19" fill="#fafaf6" stroke="#8a9896" stroke-width="1.2" />
+<rect x="350" y="131.5" width="120" height="48.5" rx="3" fill="#a88466" stroke="#76543c" stroke-width="1.2" />
+<ellipse cx="410" cy="159.5" rx="27.5" ry="19" fill="#f9fbfa" stroke="#8a9c97" stroke-width="1"/>
+<rect x="639" y="894.5" width="61" height="45.5" rx="3" fill="#a88466" stroke="#76543c" stroke-width="1.2" />
+<ellipse cx="669.5" cy="917" rx="23" ry="19.5" fill="#f9fbfa" stroke="#8a9c97" stroke-width="1"/>
+<rect x="559" y="131" width="234" height="60" rx="3" fill="#866149" stroke="#796454" stroke-width="1.2" />
+<rect x="600" y="140" width="50" height="40" rx="5" fill="#e2ebe9" stroke="#666" stroke-width="1" />
+<rect x="728" y="140" width="52" height="44" rx="3" fill="#2b2f2e" stroke="none" stroke-width="1" />
+<circle cx="742.56" cy="162" r="7" fill="#4c5250" stroke="none" stroke-width="1" />
+<circle cx="765.44" cy="162" r="7" fill="#4c5250" stroke="none" stroke-width="1" />
+<rect x="714" y="131" width="82" height="44" rx="0" fill="none" stroke="#6d6258" stroke-width="1" stroke-dasharray="5 4"/>
+<rect x="496.5" y="131" width="60" height="69.9" rx="2" fill="#d9dcdc" stroke="#7d8584" stroke-width="1.2" />
+<text x="526.5" y="169.95" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#4f5756" text-anchor="middle" >冰箱</text>
+<rect x="580" y="270" width="260" height="108" rx="6" fill="#e6ddcf" stroke="#796454" stroke-width="1.3" />
+<circle cx="630" cy="394" r="20" fill="#b79578" stroke="#796454" stroke-width="1" />
+<circle cx="710" cy="394" r="20" fill="#b79578" stroke="#796454" stroke-width="1" />
+<circle cx="790" cy="394" r="20" fill="#b79578" stroke="#796454" stroke-width="1" />
+<rect x="178" y="679" width="250" height="92.5" rx="3" fill="#be9470" stroke="#796454" stroke-width="1.3" />
+<circle cx="302" cy="650" r="27" fill="none" stroke="#9aa09d" stroke-width="1" stroke-dasharray="3 3"/>
+<rect x="277" y="628" width="50" height="44" rx="10" fill="#3d3f3e" stroke="#262828" stroke-width="1" />
+<rect x="271" y="751" width="62" height="2.5" rx="0" fill="#3a3f40" stroke="none" stroke-width="1" />
+<rect x="288" y="741" width="28" height="17" rx="0" fill="none" stroke="#8e9291" stroke-width="0.8" />
+<rect x="288" y="700" width="28" height="11" rx="2" fill="#e9e9e7" stroke="#a3a6a5" stroke-width="0.8" />
+<circle cx="398" cy="755" r="6.5" fill="#2f3331" stroke="none" stroke-width="1" />
+<path d="M622 589 L714 589 L714 730 L829 730 L829 822 L622 822 Z" fill="#c6ad98" stroke="#796454" stroke-width="1.3" />
+<rect x="622" y="589" width="12" height="233" rx="0" fill="#b39880" stroke="none" stroke-width="1" />
+<rect x="622" y="810" width="207" height="12" rx="0" fill="#b39880" stroke="none" stroke-width="1" />
+<rect x="634" y="589" width="80" height="24" rx="0" fill="#b39880" stroke="none" stroke-width="1" />
+<rect x="805" y="730" width="24" height="80" rx="0" fill="#b39880" stroke="none" stroke-width="1" />
+<rect x="634" y="613" width="22" height="58.33" rx="4" fill="#e5d7c9" stroke="#c9b5a2" stroke-width="0.8" />
+<rect x="634" y="671.33" width="22" height="58.33" rx="4" fill="#e5d7c9" stroke="#c9b5a2" stroke-width="0.8" />
+<rect x="634" y="729.67" width="22" height="58.33" rx="4" fill="#e5d7c9" stroke="#c9b5a2" stroke-width="0.8" />
+<rect x="656" y="788" width="74.5" height="22" rx="4" fill="#e5d7c9" stroke="#c9b5a2" stroke-width="0.8" />
+<rect x="730.5" y="788" width="74.5" height="22" rx="4" fill="#e5d7c9" stroke="#c9b5a2" stroke-width="0.8" />
+<rect x="656" y="613" width="58" height="87.5" rx="6" fill="#f1e7de" stroke="#d6c6b5" stroke-width="1" />
+<rect x="656" y="700.5" width="58" height="87.5" rx="6" fill="#f1e7de" stroke="#d6c6b5" stroke-width="1" />
+<rect x="714" y="730" width="91" height="58" rx="6" fill="#f1e7de" stroke="#d6c6b5" stroke-width="1" />
+<circle cx="794" cy="650" r="40" fill="#e8dfd0" stroke="#9e8a73" stroke-width="1.2" />
+<circle cx="794" cy="650" r="20" fill="none" stroke="#c2b39f" stroke-width="1" />
+<g transform="translate(942,808.5) rotate(-223.04)"><rect x="-41" y="-34" width="82" height="67" rx="6" fill="#b07a5a" stroke="#796454" stroke-width="1.2"/><rect x="-41" y="-34" width="82" height="12" rx="4" fill="#8a5a40"/><rect x="-41" y="-34" width="12" height="67" rx="3" fill="#7a5a43"/><rect x="29" y="-34" width="12" height="67" rx="3" fill="#7a5a43"/></g>
+<circle cx="716.5" cy="605" r="15" fill="#f4e4c8" stroke="#a08060" stroke-width="1.2" />
+<line x1="710" y1="597" x2="760" y2="597" stroke="#6d5a48" stroke-width="1.2" />
+<line x1="735" y1="572" x2="735" y2="622" stroke="#6d5a48" stroke-width="1.2" />
+<rect x="1078.37" y="548.45" width="2.43" height="144.1" rx="0" fill="#283235" stroke="#283235" stroke-width="1.5" />
+<circle cx="630" cy="324" r="17" fill="none" stroke="#6d6258" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="710" cy="324" r="17" fill="none" stroke="#6d6258" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="790" cy="324" r="17" fill="none" stroke="#6d6258" stroke-width="1.1" stroke-dasharray="4 3"/>
+<circle cx="1005" cy="192" r="39" fill="#8d9c74" stroke="none" stroke-width="1" opacity=".55"/>
+<circle cx="1005" cy="192" r="21" fill="#c9bfae" stroke="#7d7466" stroke-width="1" />
+<circle cx="1005" cy="192" r="6" fill="#6f7d58" stroke="none" stroke-width="1" />
+<circle cx="542" cy="455" r="38" fill="#8d9c74" stroke="none" stroke-width="1" opacity=".55"/>
+<circle cx="542" cy="455" r="20" fill="#c9bfae" stroke="#7d7466" stroke-width="1" />
+<circle cx="542" cy="455" r="6" fill="#6f7d58" stroke="none" stroke-width="1" />
+<circle cx="980" cy="945" r="8" fill="#f3f1ec" stroke="#9b9a94" stroke-width="1" />
+<rect x="683" y="1235" width="50" height="35" rx="2" fill="#efede7" stroke="#a5a29b" stroke-width="1" />
+<rect x="662.5" y="883" width="52" height="3" rx="0" fill="#1f2223" stroke="none" stroke-width="1" />
+<rect x="720.5" y="883" width="52" height="3" rx="0" fill="#1f2223" stroke="none" stroke-width="1" />
+<rect x="494" y="1134" width="3" height="52" rx="0" fill="#1f2223" stroke="none" stroke-width="1" />
+<rect x="495.5" y="1089" width="5" height="12" rx="0" fill="#30373a" stroke="none" stroke-width="1" />
+<circle cx="506.5" cy="1095" r="6" fill="#ffd59a" stroke="#c99a5b" stroke-width="1.2" />
+<rect x="495.5" y="1219" width="5" height="12" rx="0" fill="#30373a" stroke="none" stroke-width="1" />
+<circle cx="506.5" cy="1225" r="6" fill="#ffd59a" stroke="#c99a5b" stroke-width="1.2" />
+<line x1="275" y1="294.5" x2="335" y2="294.5" stroke="#3a3f40" stroke-width="2.2" />
+<line x1="704.5" y1="894.5" x2="734.5" y2="894.5" stroke="#3a3f40" stroke-width="2.2" />
+<text x="335" y="262" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="700" fill="#293236" text-anchor="middle" >主衛浴</text>
+<text x="335" y="281" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >4.20 × 1.75 m</text>
+<text x="280" y="530" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="25" font-weight="700" fill="#293236" text-anchor="middle" >主臥套房</text>
+<text x="280" y="549" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >4.20 × 2.65 m</text>
+<text x="303" y="846" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="25" font-weight="700" fill="#293236" text-anchor="middle" >書房</text>
+<text x="303" y="865" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >4.20 × 3.75 m</text>
+<text x="250" y="1252" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="25" font-weight="700" fill="#293236" text-anchor="middle" >客房</text>
+<text x="250" y="1271" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >4.20 × 3.40 m</text>
+<text x="718" y="1004" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="700" fill="#293236" text-anchor="middle" >公用衛浴</text>
+<text x="718" y="1023" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >1.75 × 2.46 m</text>
+<text x="690" y="1185" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="19" font-weight="700" fill="#293236" text-anchor="middle" >儲藏室</text>
+<text x="690" y="1204" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >1.75 × 1.45 m</text>
+<text x="915" y="208" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="19" font-weight="700" fill="#293236" text-anchor="middle" >小陽台</text>
+<text x="915" y="227" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >2.60 × 1.42 m</text>
+<text x="875" y="1247" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="20" font-weight="700" fill="#293236" text-anchor="middle" >玄關</text>
+<text x="700" y="238" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="22" font-weight="700" fill="#293236" text-anchor="middle" >廚房＋中島餐桌</text>
+<text x="930" y="525" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="28" font-weight="700" fill="#293236" text-anchor="middle" >客廳</text>
+<text x="185" y="236" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="700" fill="#345b5a" text-anchor="middle" >濕區</text>
+<text x="185" y="254" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11.5" font-weight="400" fill="#456f6d" text-anchor="middle" >浴缸＋淋浴</text>
+<text x="410" y="222" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="700" fill="#345b5a" text-anchor="middle" >乾區</text>
+<text x="690" y="1090" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="15" font-weight="400" fill="#456f6d" text-anchor="middle" >淋浴</text>
+<text x="710" y="298" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >中島 2.60 × 1.08 m</text>
+<text x="813" y="198" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#f3e7d6" text-anchor="middle" transform="rotate(90,813,198)">食品櫃</text>
+<text x="455" y="1155" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#f3e7d6" text-anchor="middle" transform="rotate(90,455,1155)">衣櫃</text>
+<text x="455" y="427" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#f3e7d6" text-anchor="middle" transform="rotate(90,455,427)">衣櫃</text>
+<text x="1035" y="1145" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#f3e7d6" text-anchor="middle" >鞋櫃</text>
+<text x="1018" y="950" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#f3e7d6" text-anchor="middle" >展示櫃</text>
+<text x="1059" y="625" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#f3e7d6" text-anchor="middle" transform="rotate(90,1059,625)">電視櫃</text>
+<text x="1040" y="860" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#f3e7d6" text-anchor="middle" transform="rotate(90,1071,860)">書櫃</text>
+<text x="130" y="725" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="400" fill="#695a4d" text-anchor="middle" transform="rotate(90,130,725)">矮書櫃</text>
+<text x="303" y="893" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12" font-weight="400" fill="#695a4d" text-anchor="middle" >書桌對面書櫃 2.50 m</text>
+<text x="570" y="1060" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#5b6361" text-anchor="middle" transform="rotate(-90,570,1060)">客房前走廊  淨寬 1.30 m</text>
+<text x="873" y="1030" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="16" font-weight="700" fill="#5b6361" text-anchor="middle" >短走廊</text>
+<text x="873" y="1050" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12" font-weight="400" fill="#5b6361" text-anchor="middle" >淨寬 1.27 m</text>
+<text x="725" y="860" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="12.5" font-weight="400" fill="#6e6256" text-anchor="middle" >L 型沙發：距書房牆 1.26 m</text>
+<text x="540" y="1162" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="11" font-weight="700" fill="#9a7440" text-anchor="middle" >壁燈</text>
+<path d="M1040 1238 L873 1238 L873 1090" fill="none" stroke="#69877a" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M873 1010 L873 930 L888 900" fill="none" stroke="#69877a" stroke-width="2" stroke-dasharray="7 5" marker-end="url(#arw)"/>
+<line x1="70" y1="104" x2="1095" y2="104" stroke="#617d7a" stroke-width="1.4" />
+<line x1="70" y1="97" x2="70" y2="111" stroke="#617d7a" stroke-width="1.4" />
+<line x1="1095" y1="97" x2="1095" y2="111" stroke="#617d7a" stroke-width="1.4" />
+<rect x="487.5" y="92" width="190" height="22" rx="0" fill="#fbfaf7" stroke="none" stroke-width="1" />
+<text x="582.5" y="109" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700" fill="#386961" text-anchor="middle" >10.25 m｜外廓寬度</text>
+<line x1="70" y1="1304" x2="1095" y2="1304" stroke="#7f918a" stroke-width="1.2" />
+<line x1="70" y1="1295" x2="70" y2="1313" stroke="#718581" stroke-width="1.2" />
+<line x1="490" y1="1295" x2="490" y2="1313" stroke="#718581" stroke-width="1.2" />
+<line x1="630" y1="1295" x2="630" y2="1313" stroke="#718581" stroke-width="1.2" />
+<line x1="805" y1="1295" x2="805" y2="1313" stroke="#718581" stroke-width="1.2" />
+<line x1="1095" y1="1295" x2="1095" y2="1313" stroke="#718581" stroke-width="1.2" />
+<text x="280" y="1322" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="700" fill="#5e7872" text-anchor="middle" >4.20 m</text>
+<text x="560" y="1322" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="700" fill="#5e7872" text-anchor="middle" >1.40 m</text>
+<text x="717.5" y="1322" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="700" fill="#5e7872" text-anchor="middle" >1.75 m</text>
+<text x="950" y="1322" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="700" fill="#5e7872" text-anchor="middle" >2.90 m</text>
+<line x1="22" y1="125" x2="22" y2="1280" stroke="#617d7a" stroke-width="1.4" />
+<line x1="15" y1="125" x2="29" y2="125" stroke="#617d7a" stroke-width="1.4" />
+<line x1="15" y1="1280" x2="29" y2="1280" stroke="#617d7a" stroke-width="1.4" />
+<text x="16" y="702" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700" fill="#386961" text-anchor="middle" transform="rotate(-90,16,702)">11.60 m｜外廓深度</text>
+<line x1="50" y1="125" x2="50" y2="1280" stroke="#a8b5af" stroke-width="1" />
+<line x1="42" y1="125" x2="58" y2="125" stroke="#718581" stroke-width="1.2" />
+<line x1="42" y1="300" x2="58" y2="300" stroke="#718581" stroke-width="1.2" />
+<line x1="42" y1="565" x2="58" y2="565" stroke="#718581" stroke-width="1.2" />
+<line x1="42" y1="940" x2="58" y2="940" stroke="#718581" stroke-width="1.2" />
+<line x1="42" y1="1280" x2="58" y2="1280" stroke="#718581" stroke-width="1.2" />
+<text x="45" y="212.5" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#65776f" text-anchor="middle" transform="rotate(-90,45,212.5)">1.75 m</text>
+<text x="45" y="432.5" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#65776f" text-anchor="middle" transform="rotate(-90,45,432.5)">2.65 m</text>
+<text x="45" y="752.5" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#65776f" text-anchor="middle" transform="rotate(-90,45,752.5)">3.75 m</text>
+<text x="45" y="1110" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13" font-weight="700" fill="#65776f" text-anchor="middle" transform="rotate(-90,45,1110)">3.40 m</text>
+<text x="70" y="1350" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="17" font-weight="700" fill="#293236" text-anchor="start" >右下角動線：大門 → 玄關 → 短走廊 → 客廳</text>
+<text x="70" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#646a68" text-anchor="start" >圖例：</text>
+<rect x="128" y="1378" width="20" height="20" rx="2" fill="#fff2bd" stroke="#a7a9a3" stroke-width="1.2" />
+<text x="156" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >玄關</text>
+<rect x="197" y="1378" width="20" height="20" rx="0" fill="#dfe8e6" stroke="none" stroke-width="1" />
+<rect x="197" y="1378" width="20" height="20" rx="2" fill="url(#tile)" stroke="#a7a9a3" stroke-width="1.2" />
+<text x="225" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >石材地坪</text>
+<rect x="295" y="1378" width="20" height="20" rx="2" fill="url(#structural)" stroke="#a7a9a3" stroke-width="1.2" />
+<text x="323" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >實牆</text>
+<rect x="364" y="1378" width="20" height="20" rx="2" fill="#e4eff2" stroke="#5f8d99" stroke-width="1.2" />
+<text x="392" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >窗</text>
+<rect x="418.5" y="1378" width="20" height="20" rx="2" fill="none" stroke="#8a8f8c" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="446.5" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >窗簾盒（天花）</text>
+<rect x="560" y="1378" width="20" height="20" rx="2" fill="none" stroke="#6d6258" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="588" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >吊燈</text>
+<rect x="629" y="1378" width="20" height="20" rx="2" fill="#ffd59a" stroke="#c99a5b" stroke-width="1.2" />
+<text x="657" y="1393" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="14" font-weight="400" fill="#555f5b" text-anchor="start" >壁燈</text>
+<text x="70" y="1430" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#7b817d" text-anchor="start" >V5 修訂（對照 3D 模型）：整棟加寬 50 cm（外廓 10.25 m）：客房前走廊 +30、短走廊 +20、客廳東半部 +50、陽台 +50；</text>
+<text x="70" y="1450" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#7b817d" text-anchor="start" >窗型與窗位定案、各房窗簾盒 25 cm；廚房改配置（冰箱 60 cm 在廚房牆西端、東側高櫃加深成食品櫃）；主臥書櫃改衣櫃；</text>
+<text x="70" y="1470" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#7b817d" text-anchor="start" >玄關鞋櫃內嵌實牆；主衛浴浴缸＋淋浴乾濕分離；家具依真實產品尺寸重做。</text>
+<text x="70" y="1490" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="13.5" font-weight="400" fill="#7b817d" text-anchor="start" >室內門 80 cm（主臥 71 cm）、大門 90 cm、淨高 2.8 m；房間尺寸為牆中心線，走廊與沙發距離為牆面淨寬。</text>
+<rect x="70" y="1508" width="1025" height="38" rx="9" fill="#edf2ed" stroke="#c6d2c8" stroke-width="1" />
+<text x="582.5" y="1533" font-family="Noto Sans CJK TC, Noto Sans TC, Microsoft JhengHei, sans-serif" font-size="16" font-weight="500" fill="#405e56" text-anchor="middle" >外廓 10.25 × 11.60 m：118.9㎡／約 36.0 坪（含陽台、牆體）  ·  創作場景配置草案，非施工圖</text>
+</g></svg>

@@ -1,0 +1,550 @@
+{
+  "meta": {
+    "name": "嵐・悠・羊駝的家",
+    "generated": "2026-12-07",
+    "source": "src/data/layout.ts＋3D 模型實際量測",
+    "units": "m",
+    "up": "+Y",
+    "axes": {
+      "x": "東（+X）",
+      "y": "上（+Y）",
+      "z": "南（+Z）；北為 −Z"
+    },
+    "origin": "外廓西北角牆中心線（平面圖 px 70, 125），地板面 y = 0",
+    "fromPlanPx": "x = (px − 70) / 100，z = (py − 125) / 100（平面圖 1 px = 1 cm）",
+    "ceilingHeight": 2.8,
+    "outline": {
+      "widthM": 10.25,
+      "depthM": 11.6,
+      "note": "外廓寬為東西外牆中心線；深度沿用原圖 11.60 m"
+    },
+    "yaw": "物件正面方向：0° 朝南（+Z）、90° 朝東（+X）、180° 朝北、−90° 朝西（three.js rotation.y）",
+    "note": "節點為空間，邊為門或沒有牆的開放邊界；widthM 為淨寬"
+  },
+  "nodes": [
+    {
+      "id": "mbath",
+      "name": "主衛浴",
+      "kind": "bathroom",
+      "areaM2": 7.35,
+      "rect": [
+        0,
+        0,
+        4.2,
+        1.75
+      ],
+      "neighbors": [
+        "mbed"
+      ],
+      "windows": [
+        "win-mbath"
+      ],
+      "downlights": 2,
+      "fixedObjects": [
+        "mbath-tub",
+        "mbath-spout",
+        "mbath-valve",
+        "mbath-head",
+        "mbath-drain",
+        "mbath-towel-shelf",
+        "mbath-screen",
+        "mbath-wc",
+        "mbath-paper",
+        "mbath-vanity",
+        "mbath-towel-bar"
+      ],
+      "furniture": [],
+      "decor": [
+        "mbath-shampoo",
+        "mbath-bodywash",
+        "mbath-candle",
+        "mbath-rolls",
+        "mbath-tray",
+        "mbath-soap",
+        "mbath-cup",
+        "mbath-succulent"
+      ]
+    },
+    {
+      "id": "mbed",
+      "name": "主臥",
+      "kind": "room",
+      "areaM2": 11.13,
+      "rect": [
+        0,
+        1.75,
+        4.2,
+        4.4
+      ],
+      "neighbors": [
+        "living",
+        "mbath"
+      ],
+      "windows": [
+        "win-mbed"
+      ],
+      "downlights": 2,
+      "fixedObjects": [
+        "mbed-slat",
+        "mbed-ns-W",
+        "mbed-ns-E",
+        "mbed-lamp-W",
+        "mbed-lamp-E",
+        "mbed-wardrobe",
+        "mbed-curtains"
+      ],
+      "furniture": [
+        "mbed-bed",
+        "mbed-rug"
+      ],
+      "decor": []
+    },
+    {
+      "id": "study",
+      "name": "書房",
+      "kind": "room",
+      "areaM2": 15.75,
+      "rect": [
+        0,
+        4.4,
+        4.2,
+        8.15
+      ],
+      "neighbors": [
+        "living"
+      ],
+      "windows": [
+        "win-study"
+      ],
+      "downlights": 4,
+      "fixedObjects": [
+        "study-low-shelf",
+        "study-shelf",
+        "study-curtains"
+      ],
+      "furniture": [
+        "study-desk",
+        "study-monitor",
+        "study-chair",
+        "study-lamp",
+        "study-rug"
+      ],
+      "decor": []
+    },
+    {
+      "id": "guest",
+      "name": "客房",
+      "kind": "room",
+      "areaM2": 14.28,
+      "rect": [
+        0,
+        8.15,
+        4.2,
+        11.55
+      ],
+      "neighbors": [
+        "hall-guest"
+      ],
+      "windows": [
+        "win-guest"
+      ],
+      "downlights": 2,
+      "fixedObjects": [
+        "guest-headboard",
+        "guest-ns-W",
+        "guest-ns-E",
+        "guest-lamp-W",
+        "guest-lamp-E",
+        "guest-wardrobe",
+        "guest-curtains"
+      ],
+      "furniture": [
+        "guest-bed",
+        "guest-rug"
+      ],
+      "decor": []
+    },
+    {
+      "id": "kitchen",
+      "name": "廚房＋中島",
+      "kind": "room",
+      "areaM2": 10.178,
+      "rect": [
+        4.2,
+        0,
+        7.65,
+        2.95
+      ],
+      "neighbors": [
+        "balcony",
+        "living"
+      ],
+      "windows": [
+        "win-kitchen"
+      ],
+      "downlights": 2,
+      "fixedObjects": [
+        "fridge",
+        "kitchen-run",
+        "kitchen-tall",
+        "island",
+        "pendant-1",
+        "pendant-2",
+        "pendant-3"
+      ],
+      "furniture": [
+        "stool-1",
+        "stool-2",
+        "stool-3"
+      ],
+      "decor": []
+    },
+    {
+      "id": "balcony",
+      "name": "小陽台",
+      "kind": "outdoor",
+      "areaM2": 3.692,
+      "rect": [
+        7.65,
+        -0.07,
+        10.25,
+        1.35
+      ],
+      "neighbors": [
+        "kitchen"
+      ],
+      "windows": [],
+      "downlights": 1,
+      "fixedObjects": [],
+      "furniture": [],
+      "decor": [
+        "balcony-plant"
+      ]
+    },
+    {
+      "id": "living",
+      "name": "客廳",
+      "kind": "room",
+      "areaM2": 29.645,
+      "rect": [
+        4.2,
+        2.95,
+        10.25,
+        7.85
+      ],
+      "neighbors": [
+        "mbed",
+        "study",
+        "kitchen",
+        "hall-guest",
+        "hall-short"
+      ],
+      "windows": [
+        "win-living"
+      ],
+      "downlights": 6,
+      "fixedObjects": [
+        "tv-slat",
+        "living-curtains",
+        "tv-cabinet",
+        "tv",
+        "display-shelf",
+        "display-low"
+      ],
+      "furniture": [
+        "living-rug",
+        "sofa",
+        "coffee-table",
+        "armchair",
+        "floor-lamp"
+      ],
+      "decor": [
+        "display-vase",
+        "mbed-door-plant",
+        "art-sofa-1",
+        "art-sofa-2"
+      ]
+    },
+    {
+      "id": "hall-guest",
+      "name": "客房前走廊",
+      "kind": "corridor",
+      "areaM2": 5.474,
+      "rect": [
+        4.2,
+        7.64,
+        5.6,
+        11.55
+      ],
+      "neighbors": [
+        "guest",
+        "bath",
+        "storage",
+        "living"
+      ],
+      "windows": [],
+      "downlights": 0,
+      "fixedObjects": [
+        "hall-sconce-1",
+        "hall-sconce-2"
+      ],
+      "furniture": [],
+      "decor": [
+        "art-hall"
+      ]
+    },
+    {
+      "id": "bath",
+      "name": "公用衛浴",
+      "kind": "bathroom",
+      "areaM2": 4.305,
+      "rect": [
+        5.6,
+        7.64,
+        7.35,
+        10.1
+      ],
+      "neighbors": [
+        "hall-guest"
+      ],
+      "windows": [],
+      "downlights": 2,
+      "fixedObjects": [
+        "bath-vanity",
+        "bath-towel-bar",
+        "bath-wc",
+        "bath-paper",
+        "bath-screen",
+        "bath-valve",
+        "bath-head",
+        "bath-drain"
+      ],
+      "furniture": [],
+      "decor": [
+        "bath-soap"
+      ]
+    },
+    {
+      "id": "storage",
+      "name": "儲藏室",
+      "kind": "storage",
+      "areaM2": 2.538,
+      "rect": [
+        5.6,
+        10.1,
+        7.35,
+        11.55
+      ],
+      "neighbors": [
+        "hall-guest"
+      ],
+      "windows": [],
+      "downlights": 1,
+      "fixedObjects": [
+        "storage-shelf"
+      ],
+      "furniture": [],
+      "decor": [
+        "storage-box-1",
+        "storage-box-2"
+      ]
+    },
+    {
+      "id": "hall-short",
+      "name": "短走廊",
+      "kind": "corridor",
+      "areaM2": 3.366,
+      "rect": [
+        7.35,
+        7.8,
+        8.67,
+        10.35
+      ],
+      "neighbors": [
+        "living",
+        "entry"
+      ],
+      "windows": [],
+      "downlights": 2,
+      "fixedObjects": [],
+      "furniture": [],
+      "decor": []
+    },
+    {
+      "id": "entry",
+      "name": "玄關",
+      "kind": "entry",
+      "areaM2": 3.48,
+      "rect": [
+        7.35,
+        10.35,
+        10.25,
+        11.55
+      ],
+      "neighbors": [
+        "outside",
+        "hall-short"
+      ],
+      "windows": [],
+      "downlights": 1,
+      "fixedObjects": [
+        "shoe-cabinet"
+      ],
+      "furniture": [],
+      "decor": []
+    },
+    {
+      "id": "outside",
+      "name": "戶外／公共走道",
+      "kind": "outside",
+      "areaM2": null,
+      "rect": null,
+      "neighbors": [
+        "entry"
+      ],
+      "windows": [],
+      "downlights": 0,
+      "fixedObjects": [],
+      "furniture": [],
+      "decor": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "mbed",
+      "to": "living",
+      "via": "door",
+      "door": "mbed",
+      "doorKind": "swing",
+      "widthM": 0.71,
+      "at": [
+        4.2,
+        3.975
+      ]
+    },
+    {
+      "from": "study",
+      "to": "living",
+      "via": "door",
+      "door": "study",
+      "doorKind": "swing",
+      "widthM": 0.8,
+      "at": [
+        4.2,
+        4.87
+      ]
+    },
+    {
+      "from": "guest",
+      "to": "hall-guest",
+      "via": "door",
+      "door": "guest",
+      "doorKind": "swing",
+      "widthM": 0.8,
+      "at": [
+        4.2,
+        8.62
+      ]
+    },
+    {
+      "from": "mbath",
+      "to": "mbed",
+      "via": "door",
+      "door": "mbath",
+      "doorKind": "swing",
+      "widthM": 0.8,
+      "at": [
+        3.7,
+        1.75
+      ]
+    },
+    {
+      "from": "hall-guest",
+      "to": "bath",
+      "via": "door",
+      "door": "bath",
+      "doorKind": "swing",
+      "widthM": 0.75,
+      "at": [
+        5.6,
+        8.525
+      ]
+    },
+    {
+      "from": "entry",
+      "to": "outside",
+      "via": "door",
+      "door": "main",
+      "doorKind": "swing",
+      "widthM": 0.9,
+      "at": [
+        10.25,
+        11.05
+      ]
+    },
+    {
+      "from": "hall-guest",
+      "to": "storage",
+      "via": "door",
+      "door": "storage",
+      "doorKind": "slide",
+      "widthM": 0.75,
+      "at": [
+        5.6,
+        10.575
+      ]
+    },
+    {
+      "from": "balcony",
+      "to": "kitchen",
+      "via": "door",
+      "door": "balcony",
+      "doorKind": "slideGlass",
+      "widthM": 2.4,
+      "at": [
+        9,
+        1.35
+      ]
+    },
+    {
+      "from": "kitchen",
+      "to": "living",
+      "via": "open",
+      "widthM": 3.395,
+      "at": [
+        5.958,
+        2.95
+      ]
+    },
+    {
+      "from": "living",
+      "to": "hall-guest",
+      "via": "open",
+      "widthM": 1.3,
+      "at": [
+        4.91,
+        7.745
+      ]
+    },
+    {
+      "from": "living",
+      "to": "hall-short",
+      "via": "open",
+      "widthM": 1.275,
+      "at": [
+        8.038,
+        7.825
+      ]
+    },
+    {
+      "from": "hall-short",
+      "to": "entry",
+      "via": "open",
+      "widthM": 1.275,
+      "at": [
+        8.038,
+        10.35
+      ]
+    }
+  ]
+}

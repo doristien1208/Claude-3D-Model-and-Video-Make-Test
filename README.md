@@ -18,6 +18,7 @@ npm run dev
 - `http://localhost:5173/?nomerge`：不合併靜態物件（除錯、逐件檢查時用；平常會把同區同材質的靜態物件合併，繪製呼叫從兩千多次降到約三百次）
 - `http://localhost:5173/?unrolled`：燈光迴圈改回 three.js 原本的展開寫法（比較用；每個著色器編譯約慢 5 倍）
 - `npm run plan`：依 `src/data/layout.ts` 重新產生平面配置圖 `docs/嵐與悠_住宅尺寸配置_v5.svg`（牆、門窗、窗簾盒、家具都直接讀模型資料，改了 layout 之後重跑即可）；後面加路徑可另外輸出到其他位置
+- `http://localhost:5173/?nomerge&export`：重新產生創作資料包 `docs/creative-kit/`（Three.js 場景資料 `scene.json`、空間拓撲與固定物件 `topology.json` 與兩份中文說明；物件外框從模型實際量測）
 - `http://localhost:5173/compare.html`：參考版與新版並排對照（鏡頭同步，也可切換 A/B 疊圖）
 - `http://localhost:5173/tools/verify/harness.html`：自動比對幾何與像素。執行前先跑 `npm run verify:prep`，產生加了匯出功能的參考版副本
 

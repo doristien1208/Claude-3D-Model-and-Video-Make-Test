@@ -197,6 +197,8 @@ const viewLoaded = view.load(`${import.meta.env.BASE_URL}backplates/`, renderer.
 Promise.all([textures.ready, viewLoaded]).then(() => {
   probesReady = true;
   applyLight();
+  // 創作資料包：?nomerge&export 時量測物件外框並寫出場景資料與拓撲（見 src/export/kit.ts）
+  if (import.meta.env.DEV && new URLSearchParams(location.search).has('export')) import('./export/kit').then((m) => m.exportKit(house));
 });
 requestAnimationFrame(loop);
 
